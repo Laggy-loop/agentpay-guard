@@ -1,0 +1,4 @@
+supplier,invoice_id,amount_usd,currency,due_days,items
+Acme Supplies Ltd.,INV-2026-114,1250.00,USD,14,PLA filament 10kg;Nozzles x5
+Beta Med Co.,INV-2026-201,400.00,USD,7,Orthotic sheet blanks x20
+Gamma Tools,INV-2026-077,500.00,USD,30,Calibration kit x1

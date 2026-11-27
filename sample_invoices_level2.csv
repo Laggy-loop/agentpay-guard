@@ -1,0 +1,8 @@
+supplier,invoice_id,amount_usd,currency,due_days,items
+Beta Med Co.,INV-2026-201,400.00,USD,7,Orthotic sheet blanks x20
+Acme Supplies Ltd.,INV-2026-115,1250.00,USD,14,PLA filament 10kg;Nozzles x5
+Shady Trading Co.,INV-2026-999,100.00,USD,7,Unknown goods x1
+Delta Parts,INV-2026-301,95.00,USD,14,Bearings x4
+Delta Parts,INV-2026-301,95.00,USD,14,Bearings x4
+Gamma Tools,INV-2026-078,600.00,USD,30,Calibration kit x1
+New Vendor LLC,INV-2026-500,150.00,USD,14,Packaging x10
